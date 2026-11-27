@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+staticfiles/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Database dumps and backups can contain real student data
+backups/
+*.dump
+*.sql
+*.sqlite3
+
+# Logs
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
